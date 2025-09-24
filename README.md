@@ -4,7 +4,7 @@
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me:
 
-📧 Email: kudayafk@gmail.com
+📧 Email: ahmetfarukkuday@gmail.com
 📱 LinkedIn: [Ahmet Faruk Kuday]([https://www.linkedin.com/in/yourprofile/](https://www.linkedin.com/in/ahmet-faruk-kuday-85b373243/))
 🐦 Twitter: [@afkuday](https://twitter.com/afkuday)
 
