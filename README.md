@@ -1,21 +1,38 @@
-- 👋 Hello there! I’m Kuday
-- 👀 I'm interested in Python image processing and Android development.
-- 🌱 I’m currently learning Android Studio Java & Kotlin
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me:
+# Ahmet Faruk Kuday
 
-📧 Email: ahmetfarukkuday@gmail.com
-📱 LinkedIn: [Ahmet Faruk Kuday]([https://www.linkedin.com/in/yourprofile/](https://www.linkedin.com/in/ahmet-faruk-kuday-85b373243/))
-🐦 Twitter: [@afkuday](https://twitter.com/afkuday)
+**Geomatics Engineer | GIS · Remote Sensing · Computer Vision**
 
-Feel free to connect through any of these channels. I'm always open to discussions, collaboration, and new opportunities!
+I am a Geomatics Engineering graduate from Yildiz Technical University (2024), interested in combining spatial data, imagery and software to solve real-world problems. My background includes field surveying, GIS coursework and image-processing research.
 
-Best regards,
+## Selected work
 
-[Dr-Kudy]
+### UAV photogrammetry & AI-assisted image processing
+*Academic capstone · Yildiz Technical University, 2024*
 
+In a two-person project, I carried out the technical workflow: object segmentation with Segment Anything (SAM), image inpainting with LaMa, Python-assisted processing and 3D reconstruction with Agisoft Metashape. We compared models generated from original and processed UAV imagery. The results highlighted both successful object removal and limitations that require visual quality control.
 
-<!---
-Dr-Kudy/Dr-Kudy is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### [FHE Encrypted Art Gallery](https://github.com/Dr-Kudy/fhe-encrypted-art)
+Interactive educational simulation of fully homomorphic encryption concepts using Python, Flask, Tkinter and digital art. Includes a demo, screenshots and setup instructions. This is an educational simulation, not a production cryptographic implementation.
+
+### [Zama FHE Simulator](https://github.com/Dr-Kudy/zama-fhe-simulator)
+Python-based educational visualisation of encrypted computation concepts and simulated performance metrics with NumPy and Matplotlib.
+
+## Technical background
+
+| Area | Tools and experience |
+| --- | --- |
+| Geospatial | GIS coursework, coordinate systems, QGIS and ArcGIS fundamentals |
+| Earth observation | Remote sensing and image processing coursework |
+| Photogrammetry | UAV imagery, Agisoft Metashape, 3D reconstruction |
+| Programming & vision | Python, SAM, LaMa |
+| Surveying | GNSS/GPS, total station, Netcad, field measurement |
+
+## Current learning focus
+
+- Python for geospatial data processing and reproducible analysis
+- Satellite imagery, change detection and spatial data quality
+- Building practical, well-documented geospatial software projects
+
+I am open to early-career roles in GIS, remote sensing, photogrammetry and geospatial technology.
+
+**Connect:** [LinkedIn](https://www.linkedin.com/in/ahmet-faruk-kuday-85b373243/) · [Email](mailto:ahmetfarukkuday@gmail.com)
